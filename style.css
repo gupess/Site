@@ -155,3 +155,38 @@ header .mi{display:flex;align-items:center;gap:10px;width:100%;background:none;b
 header .mi:hover,header .mi:active{background:var(--bg)}
 header .mi.out{color:#c0392b}
 header .mi .mic{font-size:17px;width:22px;text-align:center}
+
+/* ===== تنظيم التباعد في الواجهة الرئيسية (نظام موحّد: 14px بين الأقسام، 12px داخل الشبكات، 16px حشوة البطاقات) ===== */
+#app{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+header{margin-bottom:16px!important}
+#app>.hero,#app>.card,#app>.tl,#app>.chips,#app>.hi{margin-top:0;margin-bottom:14px}
+.card{padding:16px}
+.card h3{margin:0 0 14px;line-height:1.4;min-height:24px}
+
+/* بطاقة الترحيب */
+.hero{padding:18px 16px;gap:16px}
+.hero .wl{margin-bottom:6px}
+.hero h2{margin:4px 0 8px;line-height:1.3}
+.hero p{line-height:1.8}
+
+/* بطاقة المحاضرة الحالية/القادمة */
+.lec{gap:8px}
+.lec b{line-height:1.35}
+.lec .tm{margin-top:6px}
+.cur .pg{margin:16px 0 8px}
+.cur .lm{line-height:1.6}
+.cur .nx{margin-top:12px;padding-top:12px;line-height:1.6}
+.card>.tag{margin-bottom:10px}
+
+/* الاختصارات */
+.tl{gap:12px}
+.tl button{padding:14px 6px;gap:8px;min-height:84px;justify-content:center}
+
+/* جدول اليوم */
+.row{gap:12px;padding:13px 6px;align-items:center}
+.row .tm{flex:none;min-width:74px;padding:7px 8px}
+.row>div{min-width:0;line-height:1.5}
+.row b{display:block;line-height:1.5}
+.row small{margin-top:3px;line-height:1.5}
+.row.on{background:rgba(201,165,92,.16)!important;box-shadow:inset -3px 0 0 var(--gold);padding-inline:12px;border-top-color:transparent}
+.row.on+.row{border-top-color:transparent}
