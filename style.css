@@ -144,59 +144,16 @@ body.login{position:relative;min-height:var(--h0,100vh)}
 .lv{animation:pulse 1.8s ease-in-out infinite}.pg i{transition:width .8s ease}
 @media (prefers-reduced-motion:reduce){.lv{animation:none}}
 
-/* قائمة الهيدر المنسدلة (الوضع الداكن + الخروج) */
-header .mn{position:relative;display:inline-block;flex:none}
-header .mnb{display:inline-flex;align-items:center;justify-content:center}
-header .mn.open .mnb{background:rgba(255,255,255,.28)!important}
-header .mm{display:none;position:absolute;top:calc(100% + 10px);inset-inline-end:0;min-width:190px;flex-direction:column;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:14px;box-shadow:0 12px 32px rgba(0,20,60,.28);padding:6px;z-index:60}
-header .mn.open .mm{display:flex;animation:mmIn .14s ease-out}
-@keyframes mmIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-header .mi{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;font-weight:700;color:var(--tx);text-align:start;cursor:pointer}
-header .mi:hover,header .mi:active{background:var(--bg)}
-header .mi.out{color:#c0392b}
-header .mi .mic{font-size:17px;width:22px;text-align:center}
-
-/* ===== تنظيم التباعد في الواجهة الرئيسية (نظام موحّد: 14px بين الأقسام، 12px داخل الشبكات، 16px حشوة البطاقات) ===== */
-#app{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
-header{margin-bottom:16px!important}
-#app>.hero,#app>.card,#app>.tl,#app>.chips,#app>.hi{margin-top:0;margin-bottom:14px}
-.card{padding:16px}
-.card h3{margin:0 0 14px;line-height:1.4;min-height:24px}
-
-/* بطاقة الترحيب */
-.hero{padding:18px 16px;gap:16px}
-.hero .wl{margin-bottom:6px}
-.hero h2{margin:4px 0 8px;line-height:1.3}
-.hero p{line-height:1.8}
-
-/* بطاقة المحاضرة الحالية/القادمة */
-.lec{gap:8px}
-.lec b{line-height:1.35}
-.lec .tm{margin-top:6px}
-.cur .pg{margin:16px 0 8px}
-.cur .lm{line-height:1.6}
-.cur .nx{margin-top:12px;padding-top:12px;line-height:1.6}
-.card>.tag{margin-bottom:10px}
-
-/* الاختصارات */
-.tl{gap:12px}
-.tl button{padding:14px 6px;gap:8px;min-height:84px;justify-content:center}
-
-/* جدول اليوم */
-.row{gap:12px;padding:13px 6px;align-items:center}
-.row .tm{flex:none;min-width:74px;padding:7px 8px}
-.row>div{min-width:0;line-height:1.5}
-.row b{display:block;line-height:1.5}
-.row small{margin-top:3px;line-height:1.5}
-.row.on{background:rgba(201,165,92,.16)!important;box-shadow:inset -3px 0 0 var(--gold);padding-inline:12px;border-top-color:transparent}
-.row.on+.row{border-top-color:transparent}
-
-/* مضارب الريشة الطائرة والتنس التفاعلية في بطاقة الترحيب (الكرات العائمة القديمة بقيت كما هي) */
-.hero .rk{position:absolute;z-index:2;background:none;border:0;padding:0;margin:0;color:#fff;cursor:pointer;opacity:.92;line-height:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;animation:fl 4.5s ease-in-out infinite}
-.hero .rk svg{display:block;transform-origin:50% 88%;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
-.hero .rk.r1{bottom:4px;inset-inline-end:10px;rotate:-28deg;animation-delay:.4s}
-.hero .rk.r2{bottom:2px;inset-inline-end:62px;rotate:22deg;animation-delay:1.4s}
-.hero .rk.sw svg{animation:rkSw .5s ease-out}
-@keyframes rkSw{0%{transform:rotate(0)}30%{transform:rotate(-40deg)}60%{transform:rotate(25deg) scale(1.06)}100%{transform:rotate(0)}}
-.hero .pj{position:absolute;z-index:3;font-size:22px;line-height:1;pointer-events:none;margin:-11px 0 0 -11px;animation:pjA .9s cubic-bezier(.2,.7,.3,1) forwards}
-@keyframes pjA{0%{opacity:1;transform:translate(0,0) rotate(0) scale(.8)}45%{opacity:1;transform:translate(calc(var(--dx)*.55),-95px) rotate(160deg) scale(1.1)}100%{opacity:0;transform:translate(var(--dx),-20px) rotate(340deg) scale(.9)}}
+/* v1.8: قائمة ☰ + كرات تفاعلية + ترتيب الرئيسية */
+header{position:relative}
+.menu{position:absolute;top:calc(100% + 8px);inset-inline-end:12px;min-width:220px;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:16px;padding:6px;box-shadow:0 14px 34px rgba(0,20,60,.28);z-index:60;animation:up .18s both}
+.menu button{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;background:none;color:inherit;font:inherit;font-weight:700;border-radius:11px;cursor:pointer;text-align:start}
+.menu button:active{background:var(--bg)}.menu .dg{color:#c0392b}.menu button span{font-size:19px}
+.fb{pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.b4{top:84px;inset-inline-end:28px;animation-delay:2.2s}.b5{top:96px;inset-inline-end:96px;animation-delay:.4s}
+@keyframes popb{0%{transform:scale(1)}35%{transform:scale(1.9) rotate(18deg);opacity:1}100%{transform:scale(1)}}
+.fb.pop{animation:popb .6s ease-out;opacity:.95}
+.hero{padding:14px 16px}.hero .dl{width:74px;height:74px}
+.card h3 .ct{font-size:12px;background:var(--bg);color:var(--mu);border-radius:10px;padding:1px 9px;margin-inline-start:auto;font-weight:700}
+.card{margin-bottom:12px}.tl{margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){.fb.pop,.menu{animation:none}}
