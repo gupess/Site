@@ -143,3 +143,15 @@ body.login{position:relative;min-height:var(--h0,100vh)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
 .lv{animation:pulse 1.8s ease-in-out infinite}.pg i{transition:width .8s ease}
 @media (prefers-reduced-motion:reduce){.lv{animation:none}}
+
+/* قائمة الهيدر المنسدلة (الوضع الداكن + الخروج) */
+header .mn{position:relative;display:inline-block;flex:none}
+header .mnb{display:inline-flex;align-items:center;justify-content:center}
+header .mn.open .mnb{background:rgba(255,255,255,.28)!important}
+header .mm{display:none;position:absolute;top:calc(100% + 10px);inset-inline-end:0;min-width:190px;flex-direction:column;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:14px;box-shadow:0 12px 32px rgba(0,20,60,.28);padding:6px;z-index:60}
+header .mn.open .mm{display:flex;animation:mmIn .14s ease-out}
+@keyframes mmIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+header .mi{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;font-weight:700;color:var(--tx);text-align:start;cursor:pointer}
+header .mi:hover,header .mi:active{background:var(--bg)}
+header .mi.out{color:#c0392b}
+header .mi .mic{font-size:17px;width:22px;text-align:center}
