@@ -211,3 +211,10 @@ header .mi.out .mi-i{color:#b3261e}
 header .mi.out:hover,header .mi.out:active{background:rgba(179,38,30,.08)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) header .mi.out,:root:not([data-theme="light"]) header .mi.out .mi-i{color:#f2a199}}
 :root[data-theme="dark"] header .mi.out,:root[data-theme="dark"] header .mi.out .mi-i{color:#f2a199}
+
+/* v1.7.4: أيقونات رسمية للشريط السفلي */
+nav button{gap:4px!important;font-size:11.5px;letter-spacing:.2px}
+nav button .ic{display:flex;align-items:center;justify-content:center;width:26px;height:26px;font-size:0;line-height:0;color:rgba(255,255,255,.78);transition:color .2s,transform .2s}
+nav button .ic svg{display:block;width:22px;height:22px}
+nav button.on .ic{color:var(--gold);transform:translateY(-1px)}
+nav button.on .ic svg{stroke-width:2}
