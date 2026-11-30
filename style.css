@@ -232,3 +232,33 @@ nav .bdg{position:absolute;top:-5px;inset-inline-start:-9px;min-width:16px;heigh
 .pst .pt b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pst .pt small{display:block;color:var(--mu);margin-top:2px}
 .pst .ch{color:var(--mu);flex:none;display:flex}
+
+/* v1.7.6: تناسق وترتيب */
+:root{--r:18px;--gap:14px}
+.card,.hero,.pst{border-radius:var(--r)}
+#app>.pst{margin-bottom:var(--gap)}
+#app{padding-bottom:calc(128px + env(safe-area-inset-bottom,0px))}
+.si{display:inline-block;vertical-align:-3px;margin-inline-end:6px;flex:none}
+.btn .si:only-child,.nk .si,.dash .si,.em .si,.card h3 .si{margin:0}
+.card h3 .si{color:var(--gold)}
+.btn .si{vertical-align:-4px}
+.nk{display:flex;align-items:center;color:var(--pr)}.nk .si{width:26px;height:26px}
+.dash .si{display:block;margin:0 auto 6px;color:var(--gold)}
+.seg button .si{vertical-align:-3px}
+.em{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 10px;text-align:center;color:var(--mu);font-size:14px}
+.em .si{width:28px;height:28px;color:var(--gold);opacity:.8}
+.done .si{color:#14633a;vertical-align:-4px}
+.ldot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff5a5a;margin-inline-end:6px;vertical-align:1px;box-shadow:0 0 0 3px rgba(255,90,90,.25)}
+/* بطاقة الترحيب: المضارب والكرات زينة هادئة ولا تغطي النص */
+.hero{padding-bottom:22px}
+.hero>div{position:relative;z-index:3}
+.hero .fb{opacity:.2}
+.hero .rk{opacity:.3!important;scale:.72}
+.hero .rk.r1{bottom:-24px;inset-inline-end:2px}
+.hero .rk.r2{bottom:-26px;inset-inline-end:46px}
+.hero .dl{width:70px;height:70px}
+/* بطاقة المحاضرة: كبسولتان بنفس الشكل */
+#lc .lec{gap:6px}
+#lc .tag,#lc .lec .tm{display:inline-flex;align-items:center;height:30px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;line-height:1;margin:0;width:max-content}
+#lc .tag{margin-bottom:12px;background:var(--gold);color:#0b1f44}
+#lc:not(.cur) .lec .tm{margin-top:8px;background:transparent!important;color:var(--pr)!important;border:1px solid var(--gold)}
