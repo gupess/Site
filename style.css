@@ -220,3 +220,15 @@ nav button.on .ic{color:var(--gold);transform:translateY(-1px)}
 nav button.on .ic svg{stroke-width:2}
 header .bellb{display:inline-flex;align-items:center;justify-content:center;color:#fff}
 header .bellb svg{display:block}
+
+/* v1.7.5: شارات الشريط السفلي + شريط آخر تبليغ */
+nav button .ic{position:relative;overflow:visible}
+nav .bdg{position:absolute;top:-5px;inset-inline-start:-9px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:var(--gold);color:#003478;font:700 10px/16px inherit;font-style:normal;text-align:center;box-shadow:0 0 0 2px #003478}
+.pst{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-inline-start:5px solid var(--gold);border-radius:16px;padding:12px 14px;margin:0 0 14px;font:inherit;cursor:pointer}
+.pst:active{transform:scale(.99)}
+.pst .pi{color:var(--pr);flex:none;display:flex}
+.pst .pt{flex:1;min-width:0;display:block}
+.pst .pt .tag{margin:0 0 4px}
+.pst .pt b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pst .pt small{display:block;color:var(--mu);margin-top:2px}
+.pst .ch{color:var(--mu);flex:none;display:flex}
