@@ -262,3 +262,9 @@ nav .bdg{position:absolute;top:-5px;inset-inline-start:-9px;min-width:16px;heigh
 #lc .tag,#lc .lec .tm{display:inline-flex;align-items:center;height:30px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;line-height:1;margin:0;width:max-content}
 #lc .tag{margin-bottom:12px;background:var(--gold);color:#0b1f44}
 #lc:not(.cur) .lec .tm{margin-top:8px;background:transparent!important;color:var(--pr)!important;border:1px solid var(--gold)}
+
+/* v1.7.7: مؤشر البث المباشر = ضوء أحمر نابض فقط */
+.cur .lv{background:none!important;padding:0!important;margin:0!important;animation:none!important;display:inline-flex;align-items:center}
+.cur .ldot{width:10px;height:10px;margin:0;background:#ff4d4d;vertical-align:baseline;animation:ring 1.7s ease-out infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,77,77,.65)}80%,100%{box-shadow:0 0 0 10px rgba(255,77,77,0)}}
+@media (prefers-reduced-motion:reduce){.cur .ldot{animation:none;box-shadow:0 0 0 3px rgba(255,77,77,.3)}}
