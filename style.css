@@ -218,3 +218,5 @@ nav button .ic{display:flex;align-items:center;justify-content:center;width:26px
 nav button .ic svg{display:block;width:22px;height:22px}
 nav button.on .ic{color:var(--gold);transform:translateY(-1px)}
 nav button.on .ic svg{stroke-width:2}
+header .bellb{display:inline-flex;align-items:center;justify-content:center;color:#fff}
+header .bellb svg{display:block}
