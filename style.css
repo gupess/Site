@@ -241,3 +241,32 @@ nav button.on .ic{background:rgba(255,255,255,.16)}
 nav button .ic svg{display:block;width:22px;height:22px}
 nav button.on .ic svg{stroke-width:2}
 nav .bdg{position:absolute;top:-3px;inset-inline-start:8px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:var(--gold);color:#003478;font:700 10px/16px inherit;font-style:normal;text-align:center;box-shadow:0 0 0 2px #003478}
+
+/* v1.7.8: الرئيسية الذكية */
+[data-a="gosch"]{cursor:pointer}
+.row.dn{opacity:.55}.row.dn .tm{text-decoration:line-through}
+.row .dk{margin-inline-start:auto;color:#1b7f4b;display:flex;flex:none}
+.row.lk:active,#lc[data-a]:active{background-color:rgba(201,165,92,.12)}
+.tp{display:flex;align-items:center;gap:10px;margin:-4px 0 10px;font-size:12.5px;color:var(--mu)}
+.tp .tb{flex:1;height:6px;border-radius:6px;background:var(--bd);overflow:hidden;display:block}
+.tp .tb i{display:block;height:100%;border-radius:6px;background:var(--gold);transition:width .6s}
+.pv{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:12px 14px;border:1px dashed var(--gold);border-radius:14px;background:transparent;color:var(--tx);font:inherit;text-align:start;cursor:pointer}
+.pv .pvl{flex:none;background:var(--gold);color:#0b1f44;border-radius:999px;padding:4px 12px;font-weight:700;font-size:12.5px}
+.pv .pvt{flex:1;min-width:0;display:block}.pv .pvt b{display:block}.pv small{display:block;color:var(--mu);margin-top:2px}
+.pv .ch{color:var(--mu);display:flex;flex:none}.pv .ch .si,.pst .ch .si{margin:0}
+.pst.urg{border-color:#d93b3b;background:rgba(217,59,59,.1)}
+.pst.urg .pi{color:#d93b3b}
+.tag.ug{background:#d93b3b;color:#fff}
+.row.urg{background:rgba(217,59,59,.07);border-radius:10px}
+.wn.slim{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px}
+.wn.slim .wi{color:var(--gold);display:flex}.wn.slim .wi .si{margin:0}
+.wn.slim .wt{flex:1;min-width:150px;font-size:12.5px;line-height:1.6}
+.wn.slim .xb{padding:0 10px;min-width:36px}.wn.slim .xb .si{margin:0}
+.chk{display:flex;align-items:center;gap:8px;margin:10px 0}.chk input{width:auto;margin:0}
+.as .chip.ok{background:#e7f6ee;color:#14633a}.as .chip.no{background:#fdecea;color:#b3261e}
+:root[data-theme="dark"] .as .chip.ok{background:rgba(76,200,138,.16);color:#7fe0b0}
+:root[data-theme="dark"] .as .chip.no{background:rgba(242,161,153,.16);color:#f2a199}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .as .chip.ok{background:rgba(76,200,138,.16);color:#7fe0b0}:root:not([data-theme="light"]) .as .chip.no{background:rgba(242,161,153,.16);color:#f2a199}}
+.as .row .chip{margin-inline-start:auto}
+.as .go{width:100%;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px}
+#sdToday{scroll-margin-top:90px}
