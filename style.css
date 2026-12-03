@@ -333,3 +333,9 @@ body{overscroll-behavior-y:contain}
 .nfx .kf .btn:not(.g){color:var(--tx)!important;border-bottom-color:var(--gold)!important;font-weight:700}
 .nfx .kf .btn .n{background:transparent;padding:0;margin-inline-start:4px;color:inherit;opacity:.75}
 .nfx .kf .btn .si{margin-inline-end:4px;vertical-align:-2px}
+
+/* v1.8.2: الرئيسية أخف */
+.es{margin:0;padding:6px 0 10px;text-align:center;color:var(--mu);font-size:14px}
+#lc .lr{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+#lc .lr .tag{margin:0}
+#lc .lr .tm{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700;line-height:1;color:var(--pr);background:rgba(106,165,255,.14);border:0}
