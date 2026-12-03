@@ -315,3 +315,21 @@ body{overscroll-behavior-y:contain}
 /* انتقال ناعم بين التبويبات */
 #app.an>button,#app.an>.pst{animation:up .45s both}
 @media (prefers-reduced-motion:reduce){#app.an>*,.sk i,#ptr.spin svg{animation:none!important}}
+
+/* v1.8.1: صفحة الملازم */
+.sb{position:relative;margin-bottom:10px}
+.sb input{margin:0;padding-inline-start:44px;height:48px}
+.sb .si{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);margin:0;color:var(--mu);pointer-events:none}
+.nfx{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--bg);margin:0 -14px 12px;padding:6px 14px 2px;box-shadow:0 10px 12px -12px rgba(0,0,0,.55)}
+.nfx .chips{margin:0;padding:2px 8px 8px;margin-inline:-8px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);scrollbar-width:none}
+.nfx .chips::-webkit-scrollbar{display:none}
+.nfx .chips .btn .tx{display:inline-block;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.nfx .n{font-style:normal;font-size:11.5px;font-weight:700;margin-inline-start:6px;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.16)}
+.nfx .btn.g .n{background:rgba(201,165,92,.2);color:var(--gold)}
+.nfx .btn.z{opacity:.5}
+/* أنواع الملفات: تبويبات بخط سفلي */
+.nfx .kf{padding-top:0;padding-bottom:0;gap:2px;border-bottom:1px solid var(--bd)}
+.nfx .kf .btn{background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:var(--mu)!important;padding:9px 12px;font-size:13.5px;font-weight:500}
+.nfx .kf .btn:not(.g){color:var(--tx)!important;border-bottom-color:var(--gold)!important;font-weight:700}
+.nfx .kf .btn .n{background:transparent;padding:0;margin-inline-start:4px;color:inherit;opacity:.75}
+.nfx .kf .btn .si{margin-inline-end:4px;vertical-align:-2px}
