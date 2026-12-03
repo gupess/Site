@@ -270,3 +270,48 @@ nav .bdg{position:absolute;top:-3px;inset-inline-start:8px;min-width:16px;height
 .as .row .chip{margin-inline-start:auto}
 .as .go{width:100%;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px}
 #sdToday{scroll-margin-top:90px}
+
+/* v1.8: تحسينات الصفحات */
+body{overscroll-behavior-y:contain}
+/* الجدول: أيام قابلة للطي */
+.card h3.dtg{display:flex;align-items:center;gap:8px;cursor:pointer;margin-bottom:0}
+.card.dy.open h3.dtg,.card.past h3.dtg[aria-expanded="true"]{margin-bottom:12px}
+.dc{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:500;color:var(--mu)}
+.dc .si{margin:0;transition:transform .2s}
+.dy.open .dc .si,.past h3[aria-expanded="true"] .dc .si{transform:rotate(-90deg)}
+/* الملازم: مفضّلة */
+.star{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:0;border-radius:12px;background:transparent;color:var(--mu);cursor:pointer;padding:0}
+.star .si{margin:0}.star.on{color:var(--gold)}.star.on svg{fill:currentColor}
+.kf .btn .si{margin-inline-end:4px;vertical-align:-2px}
+/* التبليغات: عدّ تنازلي وسابقة */
+.cd{flex:none;margin-inline-start:auto;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;background:rgba(201,165,92,.16);color:var(--gold)}
+.cd.soon{background:#d93b3b;color:#fff}
+.row.pa{opacity:.6}
+.row.pa .cd{background:transparent;color:var(--mu);font-weight:500}
+/* الدخول: إظهار الرمز */
+.pw{position:relative}.pw input{padding-inline-end:48px}
+.eye{position:absolute;inset-inline-end:4px;top:4px;bottom:14px;width:44px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:var(--mu);cursor:pointer;padding:0}
+.eye .si{margin:0}
+/* الحضور: عدّاد ثابت وتصفية */
+.stk{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--bg);padding:8px 0 4px;margin:0 -2px}
+.stk .sc{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.stk .sc b{font-size:26px;color:var(--gold);line-height:1}.stk .sc span{color:var(--mu);font-size:13px}.stk .sc em{margin-inline-start:auto;font-style:normal;font-weight:700;color:var(--pr)}
+.stk .bar{margin-bottom:8px}.stk .chips{margin-bottom:0;padding-bottom:6px}
+.bk{margin:6px 0 4px;gap:8px}
+/* لوحة المشرف */
+.dash>div[data-a]{cursor:pointer;transition:transform .12s}.dash>div[data-a]:active{transform:scale(.96)}
+/* حالة الاتصال */
+#off{position:fixed;inset-inline:14px;bottom:calc(98px + env(safe-area-inset-bottom,0px));z-index:70;display:none;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:14px;background:#3a1d1d;color:#ffd2cc;border:1px solid rgba(242,161,153,.45);font-size:13px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#off.on{display:flex}#off .si{margin:0;flex:none}
+/* هيكل التحميل */
+.sk{padding-top:18px;display:grid;gap:14px}
+.sk i{display:block;border-radius:var(--r,18px);background:linear-gradient(100deg,var(--card) 30%,rgba(255,255,255,.08) 50%,var(--card) 70%);background-size:220% 100%;border:1px solid var(--bd);animation:shm 1.3s linear infinite}
+@keyframes shm{from{background-position:120% 0}to{background-position:-120% 0}}
+/* سحب للتحديث */
+#ptr{position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);inset-inline-start:50%;margin-inline-start:0;left:50%;width:40px;height:40px;border-radius:50%;background:var(--card);color:var(--gold);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;z-index:80;opacity:0;pointer-events:none;transform:translate(-50%,0);box-shadow:0 6px 18px rgba(0,0,0,.3);transition:opacity .2s}
+#ptr .si{margin:0}
+#ptr.spin svg{animation:spn .8s linear infinite}
+@keyframes spn{to{transform:rotate(360deg)}}
+/* انتقال ناعم بين التبويبات */
+#app.an>button,#app.an>.pst{animation:up .45s both}
+@media (prefers-reduced-motion:reduce){#app.an>*,.sk i,#ptr.spin svg{animation:none!important}}
