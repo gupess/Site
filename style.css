@@ -339,3 +339,14 @@ body{overscroll-behavior-y:contain}
 #lc .lr{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
 #lc .lr .tag{margin:0}
 #lc .lr .tm{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700;line-height:1;color:var(--pr);background:rgba(106,165,255,.14);border:0}
+
+/* v1.8.3: الجدول */
+.card h3.dtg{flex-wrap:wrap;row-gap:0}
+.dtg .ds{flex-basis:100%;order:5;margin-top:4px;margin-inline-start:14px;font-size:13px;font-weight:500;color:var(--mu)}
+.nd{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-inline-start:8px;box-shadow:0 0 0 3px rgba(201,165,92,.25)}
+.dtl{display:flex;justify-content:flex-end;margin:-2px 0 8px}
+.dtl .lnk{padding:4px 6px;font-size:13px}
+.ft{text-align:center;font-size:11.5px;line-height:1.9;opacity:.8;margin-top:4px}
+.k.nw{background:#e7f6ee;color:#14633a;margin-inline-start:6px}
+:root[data-theme="dark"] .k.nw{background:rgba(76,200,138,.16);color:#7fe0b0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .k.nw{background:rgba(76,200,138,.16);color:#7fe0b0}}
