@@ -1,7 +1,7 @@
 /* اختبر نفسك — وحدة الأسئلة الاختيارية (MCQ)
    تُحمَّل بعد app.js وتعتمد عليه (S, act, render, esc, IC). الأسئلة تُقرأ من mcq.json */
 (()=>{
-const MQV="1",LT=["أ","ب","ج","د","هـ","و"];
+const MQV="2",LT=["أ","ب","ج","د","هـ","و"];
 const hs=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return(h>>>0).toString(36)};
 const ld=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
