@@ -37,3 +37,23 @@
 .mqk.ok{background:rgba(46,160,100,.12)}.mqk.ok .si{color:#2ea064}
 .mqk.bad{background:rgba(217,59,59,.12)}.mqk.bad .si{color:#d93b3b}
 .mqx{font-size:13.5px;color:var(--mu);margin:6px 0 0;line-height:1.8}
+
+/* الاختبار الرسمي */
+.mqx.open{border-color:var(--gold)}
+.mqx .chip{display:inline-flex;align-items:center;padding:3px 12px;border-radius:999px;font-size:12.5px;font-weight:700}
+.mqx .chip.ok,.mq .chip.ok{background:#e7f6ee;color:#14633a}.mqx .chip.no,.mq .chip.no{background:#fdecea;color:#b3261e}
+:root[data-theme="dark"] .mqx .chip.ok,:root[data-theme="dark"] .mq .chip.ok{background:rgba(76,200,138,.16);color:#7fe0b0}
+:root[data-theme="dark"] .mqx .chip.no,:root[data-theme="dark"] .mq .chip.no{background:rgba(242,161,153,.16);color:#f2a199}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mqx .chip.ok,:root:not([data-theme="light"]) .mq .chip.ok{background:rgba(76,200,138,.16);color:#7fe0b0}:root:not([data-theme="light"]) .mqx .chip.no,:root:not([data-theme="light"]) .mq .chip.no{background:rgba(242,161,153,.16);color:#f2a199}}
+.mq .mqh .chip{margin-inline-start:auto}
+.mq .mqh .ttl+.chip+.btn{margin-inline-start:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mqx .go,.mq .row2 .go{min-height:46px;font-size:15px}
+.mqb.sel{border-color:var(--gold);background:rgba(201,165,92,.16)}.mqb.sel .lt{background:var(--gold);color:#0b1f44}
+.mq-nx:disabled{opacity:.45;cursor:default}
+.xst{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.xst div{text-align:center;padding:10px 4px;border-radius:12px;background:rgba(127,127,127,.12)}
+.xst b{display:block;font-size:18px;color:var(--gold)}.xst small{font-size:11.5px;color:var(--mu)}
+.mq .row .chip{margin-inline-start:auto;flex:none;display:inline-flex;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700}
+.mqx .mqh{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.mqx .mqh .ttl{flex:1;font-size:17px}
