@@ -356,3 +356,29 @@ body{overscroll-behavior-y:contain}
 .pst::before{content:"";position:absolute;inset-block:16px;inset-inline-start:0;width:4px;background:var(--gold);border-start-end-radius:4px;border-end-end-radius:4px}
 .pst.urg{border-inline-start-color:#d93b3b}
 .pst.urg::before{background:#d93b3b}
+
+/* v2.0-a: صف التبليغ بسطرين + لون نص ذهبي مقروء */
+:root{--gt:#80590f}
+:root[data-theme="dark"]{--gt:#e6c47e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gt:#e6c47e}}
+.row.pr{flex-direction:column;align-items:stretch;gap:4px}
+.row.pr>.ph{display:flex;align-items:center;gap:8px;flex:none;min-width:0;margin-bottom:2px}
+.row.pr>.ph .cd,.row.pr>.ph .btn{margin-inline-start:auto}
+.row.pr>.ph .cd+.btn{margin-inline-start:0}
+.cd{color:var(--gt)}
+.cd.soon{color:#fff}
+.row.pa .cd{color:var(--mu)}
+/* v2.0-b: إصلاحات من فحص الوضع الفاتح */
+:root{--mu:#56637d}
+nav button .ic .bdg{font-family:inherit;font-size:10px;font-weight:700;line-height:16px}
+header .bdot{top:6px;inset-inline-end:6px}
+bdi{unicode-bidi:isolate}
+.stk .sc b{color:var(--gt)}
+.nfx .btn.g .n{color:var(--gt)}
+.stk{background:var(--card)}
+
+/* v2.0: تحديث التطبيق + ما الجديد */
+#upd{position:fixed;inset-inline:14px;bottom:calc(98px + env(safe-area-inset-bottom,0px));z-index:75;display:flex;align-items:center;gap:8px;padding:10px 12px 10px 14px;border-radius:14px;background:var(--gold);color:#0b1f44;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#upd span{flex:1}#upd .btn{background:#0b1f44!important;color:#fff!important;border:0!important}#upd .btn.g{background:transparent!important;color:#0b1f44!important}
+.nw2 ul{margin:0 0 12px;padding-inline-start:20px;line-height:1.9;font-size:14px}.nw2 li{margin-bottom:2px}
+.nw2 h3 .si{color:var(--gold)}

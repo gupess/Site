@@ -57,3 +57,17 @@
 .mq .row .chip{margin-inline-start:auto;flex:none;display:inline-flex;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700}
 .mqx .mqh{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .mqx .mqh .ttl{flex:1;font-size:17px}
+
+/* v2.0: مؤقت، جدولة، تحليل، بنك الأسئلة */
+.mqtm{font-variant-numeric:tabular-nums;font-weight:700;padding:3px 12px;border-radius:999px;background:rgba(106,165,255,.14);color:var(--pr);margin-inline-start:auto}
+.mqtm.lo{background:#d93b3b;color:#fff}
+.mq .mqh .mqtm+.mqs{margin-inline-start:8px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.row3 .go{min-height:44px;font-size:13.5px;padding-inline:6px}
+.xr{cursor:pointer}.xr:active{background:rgba(201,165,92,.1)}
+.xd{padding:4px 0 12px;border-bottom:1px dashed var(--bd);margin-bottom:6px}
+.xb{height:8px;border-radius:8px;background:rgba(46,160,100,.25);overflow:hidden;margin:6px 0 0}
+.xb i{display:block;height:100%;background:#d93b3b;border-radius:8px}
+.mq textarea,.mq input#bn,.mq input[type=datetime-local]{width:100%;box-sizing:border-box;padding:12px;margin:6px 0;border:1px solid var(--bd);border-radius:12px;background:transparent;color:var(--tx);font:inherit;font-size:15px}
+.mq textarea{min-height:220px;line-height:1.8;resize:vertical}
+.mq .btn.d{min-width:64px}
